@@ -1,4 +1,3 @@
-
 /**
  * Solicito un número que sera el limite superior de una lista de números perfectos qyue se 
  * imprimira a partir del 2. Seguidaa de la cantidad
