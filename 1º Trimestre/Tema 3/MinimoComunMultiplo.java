@@ -1,4 +1,3 @@
-
 /**
  * Programa que calcula el Minimo Comun Multiplo a partir de dos valores solicitados al usuario. El Minico Comun Multiplo se calcula a partir del
  * MCD que a su vez se calcula con el algoritmo de Euclides.
